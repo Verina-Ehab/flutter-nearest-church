@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714120809241",
+    "project_id": "nearest-church",
+    "storage_bucket": "nearest-church.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714120809241:android:4c991188f8910324601388",
+        "android_client_info": {
+          "package_name": "com.example.flutter_church_gps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC36m907O3hkKd6hZ7eVGx8XWv1xxwyjqA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
